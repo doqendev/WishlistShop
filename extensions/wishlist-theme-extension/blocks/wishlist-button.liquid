@@ -1,0 +1,7 @@
+{% comment %} Theme App Extension: Wishlist Button {% endcomment %}
+<button class="wishlist-button" data-product-id="{{ product.id }}" data-variant-id="{{ product.selected_or_first_available_variant.id }}">
+  <span class="wishlist-button__icon">♡</span>
+  <span class="wishlist-button__label">Add to wishlist</span>
+</button>
+<script src="{{ 'wishlist.js' | asset_url }}" defer></script>
+<link rel="stylesheet" href="{{ 'wishlist.css' | asset_url }}" />

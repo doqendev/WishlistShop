@@ -1,0 +1,6 @@
+:root { font-family: ui-sans-serif, system-ui, sans-serif; }
+.container { max-width: 1200px; margin: 0 auto; padding: 1.5rem; }
+.card { border: 1px solid #eee; border-radius: 12px; padding: 1rem; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { padding: .5rem .75rem; border-bottom: 1px solid #eee; text-align: left; }
+.badge { display:inline-block; padding: .2rem .5rem; border-radius: 9999px; background: #f1f5f9; }

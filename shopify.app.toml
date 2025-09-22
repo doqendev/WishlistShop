@@ -1,0 +1,5 @@
+# Filled/updated by `shopify app dev`
+name = "Wishlist"
+client_id = ""
+application_url = "http://localhost:3000"
+embedded = true

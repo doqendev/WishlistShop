@@ -1,0 +1,3 @@
+.wishlist-button { display:inline-flex; align-items:center; gap:.5rem; padding:.5rem .75rem; border:1px solid #ddd; border-radius:9999px; background:#fff; cursor:pointer; }
+.wishlist-button__icon { font-size: 1.1rem; }
+.wishlist-drawer { position:fixed; right:1rem; bottom:1rem; width:320px; background:#fff; border:1px solid #eee; box-shadow:0 6px 24px rgba(0,0,0,.12); border-radius:12px; padding:1rem; }
