@@ -1,0 +1,32 @@
+{% schema %}
+{ "name": "Wishlist — Add Button", "target": "section" }
+{% endschema %}
+
+<button
+  class="wishlist-button"
+  data-product-gid="{{ product.admin_graphql_api_id }}"
+  data-variant-gid="{{ product.selected_or_first_available_variant.admin_graphql_api_id }}"
+>
+  <span>Add to wishlist</span>
+</button>
+
+<script>
+(() => {
+  const btn = document.currentScript.previousElementSibling;
+  btn.addEventListener('click', async () => {
+    const payload = {
+      productGid: btn.dataset.productGid,
+      variantGid: btn.dataset.variantGid
+    };
+    const res = await fetch('/apps/wishlist/items', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    if (res.ok) {
+      btn.classList.add('is-active');
+      document.dispatchEvent(new CustomEvent('wishlist:changed'));
+    }
+  });
+})();
+</script>
